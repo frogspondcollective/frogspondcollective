@@ -1,4 +1,4 @@
-![credits to killersansdoesgayshit on tumblr chat. ts so real also.](https://64.media.tumblr.com/cb58537bf0494ca2a24c3b213736d06d/b7819ea02f7cbdc0-96/s2048x3072/1e3e2c9b0203cbc14572e2782387d9a9b504fb8d.pnj)
+
 
 
 <p align="center">hi c*h enc ok? ok!</p>
